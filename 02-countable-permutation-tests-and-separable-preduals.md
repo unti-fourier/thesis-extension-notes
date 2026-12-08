@@ -1,0 +1,46 @@
+# Countable permutation tests and separable preduals
+
+Two discrete groups can have the same actions on all countable sets and opposite weak-star extension properties on the same orbit $\mathbb Z$. For virtually solvable stabilizers, countable permutation tests do detect failure in every degree.
+
+**Work in progress.** The arguments have been independently checked in writing. They have not been checked in Lean or peer reviewed. Priority is unconfirmed.
+
+## What a permutation test detects
+
+Let $\Gamma$ be discrete, $O=\Gamma x=\Gamma/H$ a nonempty countable orbit, $W=\ell^\infty(O)$ and $K^q=\ell^\infty(O^{q+1}\times O)$ for $q\geq0$. Use diagonal actions on indices, inverse pullback on functions and the specified $\ell^1$ preduals. Coefficients are duals of specified separable complex Banach spaces carrying group representations by surjective linear isometries. Morphisms are bounded, complex linear, equivariant and weak-star continuous. An admissible injection has a weak-star continuous contractive linear left inverse, which may be nonequivariant. Relative injectivity asks for an extension of every morphism along every admissible injection with no increase in norm.
+
+Let $p:I\to O$ be an equivariant surjection from a countable $\Gamma$-set. Pullback $p^\ast:W\to\ell^\infty(I)$ is admissible by any set-theoretic section. **It has a bounded equivariant weak-star continuous left inverse exactly when the fibre over $x$ contains a finite $H$-orbit.** Indeed, for any such left inverse $P$, the vector $c=P_\ast\delta_x$ is $H$-invariant and $p_\#c=\delta_x$, where $p_\#$ sums over fibres. Some entry over $x$ is nonzero. Its orbit must be finite by absolute summability. Conversely, put uniform probability $m_x$ on a finite orbit in that fibre. The rule $T\delta_{gx}=g m_x$ is well defined and extends to a norm-one preadjoint with $p_\#T=1$.
+
+The output $\rho(\mathbf v,s)=s$ and diagonal $\Delta(s)=((s,\ldots,s),s)$ give $\Delta^\ast\rho^\ast=1_W$. Thus extending $\rho^\ast$ along $p^\ast$ already gives a left inverse after composition with $\Delta^\ast$. All these permutation tests pass exactly when $H$ has no subgroup of countably infinite index. A fibre with no finite orbit yields such a point stabilizer. Conversely, if $[H:J]=\aleph_0$, use $\Gamma/J\to\Gamma/H$. In the group-only category, passing these tests suffices if the two predual actions in each extension problem and the action on $O$ factor through a common countable quotient. The image of $H$ in that quotient must be finite, since an infinite image gives such a $J$ as its kernel in $H$. Finite-stabilizer averaging then gives the extension.
+
+**Virtually solvable stabilizers.** Every infinite abelian group has a countably infinite quotient. Embed a countably infinite subgroup in a countable divisible abelian group by successively adjoining roots. Each root can be adjoined to a group $C$ by embedding it in $(C\oplus\mathbb Z)/\langle(a,-n)\rangle$ for $a\in C$ and $n\geq1$. Divisibility extends the embedding to the whole abelian group. When adjoining an element with least positive relation $nw$ in the current domain, solve $nd=f(nw)$ for its image $d$. A generator with no relation can be sent to zero. Zorn's lemma completes the extension, whose image is countably infinite. Now take the normal core of a finite-index solvable subgroup of an infinite virtually solvable $H$. The first infinite abelian factor $K/K'$ in its derived series has $K$ normal of finite index in $H$. Take the kernel $J$ of a countably infinite quotient of $K$. Its finitely many $H$-conjugates have intersection $N$. Since $K/N$ embeds in a finite product of countable groups and maps onto $K/J$, $H/N$ is countably infinite. The permutation test $\Gamma/N\to O$ detects failure for every $q$. For finite $H$, averaging over the elements taking $x$ to each output gives the extension. Hence in this range $K^q$ is relatively injective exactly when $H$ is finite.
+
+## The compactly supported homeomorphism group
+
+Let $H_c=\operatorname{Homeo}_c^+(\mathbb R)$. Rosendal and Solecki's Theorem 6 states that the full group $\operatorname{Homeo}(\mathbb R)$ has a unique proper subgroup of index below $2^{\aleph_0}$, namely $\operatorname{Homeo}_+(\mathbb R)$. The latter has index two, so it has no proper subgroup of index below $2^{\aleph_0}$. For a bounded open interval $U$, the group $G_U$ of maps fixing its complement pointwise is isomorphic to $\operatorname{Homeo}_+(\mathbb R)$ by restriction and a change of coordinates. If $M\leq H_c$ has index below $2^{\aleph_0}$, then $[G_U:G_U\cap M]\leq[H_c:M]$ forces $G_U\leq M$. These interval groups exhaust $H_c$. Thus the compact-support conclusion also follows from the published theorem. Christian Rosendal and Sławomir Solecki, *Automatic continuity of homomorphisms and fixed points on metric compacta* (2007), Theorem 6, p. 3 of the 2006 preprint, arXiv:math/0604575.
+
+Here is a direct proof for countable index. For disjoint open intervals $U_n$ inside a bounded interval, glue $D=\prod_n G_{U_n}$ into $H_c$. The glued map and its inverse are increasing bijections fixing the complement. Enumerate the cosets of $D\cap M$ in $D$, with repetitions if necessary. If every coordinate projection of $D\cap M$ were proper, choosing coordinate $n$ outside the projection of coset $n$ would miss every coset. Thus $D\cap M$ projects onto $G_U$ for some $U=U_n$. Repeat inside $U$ to obtain a second product and a full projection onto $G_V$, with $\overline V\subset U$.
+
+For $a,b\in G_V$, choose a lift in the first product intersected with $M$ agreeing with $a$ on all of $U$, and one in the second agreeing with $b$ on $V$. Their commutator equals $[a,b]$ on $V$ and is the identity elsewhere. Hence $[a,b]\in M$. Every $f$ supported in a compact subset of $V$ has this form. Pick $\tau\in G_V$ moving an interval containing the support to pairwise disjoint forward iterates, using a translation in coordinates $V\simeq\mathbb R$. Glue $\tau^k f\tau^{-k}$ on those iterates for $k\geq0$ and the identity elsewhere to obtain $F$ with $F\tau F^{-1}\tau^{-1}=f$.
+
+For arbitrary $f\in H_c$, take a bounded open interval $J$ containing its support and $\overline V$. The interval group $G_J$ is connected by linear interpolation with the identity. It is Baire for the complete metric of uniform convergence of maps and inverses on $\overline J$. The closure of $M\cap G_J$ has countably many cosets at most, so it is open by the Baire theorem and equals $G_J$ by connectedness. The maps $k$ with $\operatorname{supp}f\subset k(V)$ form a nonempty open set in $G_J$. Choose such a $k\in M\cap G_J$. Then $k^{-1}fk$ has compact support inside $V$, whence $f\in M$. This proves $M=H_c$ for countable index without a regularity assumption on $M$.
+
+## A separable coefficient that detects failure
+
+Take $\Gamma=H_c\times\mathbb Z$ as a discrete group. It acts by translations through $\mathbb Z$ on $X=\mathbb Z\cup\{\infty\}$, the one-point compactification. At $x=0$ the orbit is $\mathbb Z$. Every action of $H_c$ on a countable set is trivial by the subgroup result. Thus every countable $\Gamma$-set is inflated from $\mathbb Z$, and all the permutation tests above pass.
+
+On the two-ended compactification $D_0=[-\infty,+\infty]$, put
+$$
+E=\{v\in C(D_0,\mathbb C):v(-\infty)=0\},\qquad a(v)=v(+\infty).
+$$
+This is a separable predual with the isometric $H_c$-action by inverse pullback. Evaluation $a$ admits a norm-one linear section $z\mapsto zu$, where $u(t)=1/2+\arctan(t)/\pi$ is extended to the ends. Yet $E^{H_c}=0$ by transitivity on $\mathbb R$ and continuity at the left end.
+
+Set $V=\ell^1(\mathbb Z,E)$, $((h,n)v)_s=h(v_{s-n})$, and $(Av)_s=a(v_s)$. The equivariant contraction $A:V\to\ell^1(\mathbb Z)$ has the contractive section $(S\xi)_s=\xi(s)u$. Thus $A^\ast:W\to V^\ast$ is admissible. An extension of $\rho^\ast$ in any degree would give an equivariant weak-star continuous left inverse after applying $\Delta^\ast$. Its preadjoint $T$ would satisfy $AT=1$. The zero coordinate of $T\delta_0$ would belong to $E^{H_c}$ and have right endpoint value one. This proves failure in every degree even for a bounded left inverse of arbitrary norm.
+
+For the covariant $C(X)$ version, require the maps and the admissible splitting to be module linear. The predual action $(v\cdot f)_s=f(s)v_s$ is unital, contractive and covariant. It has right type (M) since for a finite family $f_i\geq0$,
+$$
+\sum_i\|v\cdot f_i\|_1=\sum_s\|v_s\|\sum_i f_i(s)
+\leq\|v\|_1\Big\|\sum_i f_i\Big\|_\infty .
+$$
+Both $A$ and $S$ are module linear. The finite-orbit probability used in the permutation test also stays in its output fibre. Thus the obstruction and the virtually solvable criterion apply in this category as well.
+
+For $\operatorname{Alt}_{\mathrm{fin}}(\omega_1\times\{1,\ldots,5\})\times\mathbb Z$ acting on the same $X$ through translations, all separable isometric representations factor through $\mathbb Z$, so the orbit admits extensions in every degree. Both discrete groups have the same countable sets and equivariant maps through the common quotient $\mathbb Z$. The endpoint evaluation distinguishes their extension properties. [Orbit extensions for uncountable discrete groups](02-orbit-extensions-for-uncountable-discrete-groups.md)
