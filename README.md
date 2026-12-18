@@ -144,5 +144,10 @@
 | 5 | [Sharp trimming for eight linearly ordered blocks](05-sharp-trimming-for-eight-linearly-ordered-blocks.md) | Sharp constant $39/2$ for eight equal-mass atomless blocks, allowing empty surviving pieces. Independent written verification. |
 | 5 | [Sharp trimming for five or more linearly ordered blocks](05-sharp-trimming-for-linearly-ordered-blocks.md) · [Lean source](SharpTrimming.lean) | 2026-12-17 · ✅ |
 | 7 | [A transverse crossing for the three-point right $G_p$ constant under row weights](07-right-gp-three-point-transverse-crossing-under-row-weights.md) | With the stated weight-ratio hypothesis, the maximizing partition changes exactly once on $[1,4/3]$ and the constant has a corner. Written verification only. |
+| 1 | [Hölder realization of prescribed critical centres](01-holder-realization-of-prescribed-critical-centres.md) | 2026-12-18 · Independent written verification. |
+| 1 | [Coordinatewise clipping in the plane and the three-dimensional ball](01-coordinatewise-clipping-in-the-plane-and-the-three-dimensional-ball.md) | 2026-12-18 · Independent written verification. |
+| 1 | [Lipschitz realization of prescribed centres for fixed polytopes](01-lipschitz-realization-of-prescribed-centres-for-fixed-polytopes.md) | 2026-12-18 · Independent written verification. |
+| 6 | [Exceptional rows and optimal common measures](06-discrete-pair-groupoid-exceptional-row-optimal-face.md) | 2026-12-18 · Independent written verification. |
+| 7 | [The two-block profile down to p = 103/98](07-right-gp-three-point-two-block-103-98-addendum.md) | 2026-12-18 · Independent written verification. |
 
 The stabilizer note proves a comparison for compact Hausdorff actions with uniformly bounded finite stabilizers, without requiring finitely many stabilizer elements or conjugacy classes. It separates the sharp matrix reconstruction constant from the bound for the inverse cohomological comparison.
