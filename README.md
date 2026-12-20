@@ -137,6 +137,10 @@
 | 3 | [Budget recovery from pointwise reduced-cost bounds](03-budget-recovery-from-pointwise-reduced-cost-bounds.md) | The pointwise reduced-cost recovery equivalence is checked in Lean. The fixed-set interpretation and examples are checked in writing. |
 | 3 | [Pointwise reduced-cost corrections without a continuous selection](03-pointwise-reduced-cost-corrections-without-a-continuous-selection.md) | 2026-12-19 · Independent written verification. |
 | 3 | [The sharp residual width for continuous corrections in the six-variable example](03-residual-width-threshold-for-continuous-corrections-addendum.md) | 2026-12-19 · Independent written verification. |
+| 3 | [Nearest $\ell^p$ corrections and a critical exponent in a six-variable linear program](03-six-variable-lp-correction-distances-and-critical-exponent.md) | 2026-12-20 · Independent written verification. |
+| 3 | [The cost of continuity in a six-variable correction problem](03-six-variable-weighted-euclidean-continuous-correction-gap.md) | 2026-12-20 · Independent written verification. |
+| 3 | [When do pointwise LP corrections admit a continuous choice?](03-continuous-lp-corrections-under-distance-budgets.md) | 2026-12-20 · Independent written verification. |
+| 3 | [Continuous LP corrections in polyhedral balls](03-continuous-lp-corrections-in-polyhedral-balls.md) | 2026-12-20 · Independent written verification. |
 | 5 | [An eight-cell Bernstein certificate for the sharp one-third overlap](05-free-group-boundary-one-third-eight-cell-bernstein.md) | Sharp continuous overlap $20/53$, giving limiting full $\ell^1$ defect $66/53$ at $m/R\to1/3$. Lean verifies both transports, the continuous maximin value and the stated group limit. |
 | 5 | [Optimal depth laws at the one-third ratio](05-free-group-boundary-one-third-optimal-depth-laws.md) | Written-checked classification of weak depth limits and uniform density bound; the numerical group limit is checked in Lean. |
 | 5 | [Saturated sets and the critical exponent for overlap certificates](05-overlap-certificates-saturated-sets-critical-l2.md) | Written-checked small-set criterion for bounded densities at $L^2$ and counterexamples below it. |
@@ -153,7 +157,16 @@
 | 1 | [Lipschitz realization of prescribed centres for fixed polytopes](01-lipschitz-realization-of-prescribed-centres-for-fixed-polytopes.md) | 2026-12-18 · Independent written verification. |
 | 1 | [Forced tips for a square target with Euclidean errors](01-forced-tips-for-a-square-target-with-euclidean-errors.md) | 2026-12-19 · Independent written verification. |
 | 1 | [Cylinder oscillation and uniform convergence on the ends of a rooted tree](01-cylinder-oscillation-and-uniform-cauchy-convergence-on-tree-ends.md) | 2026-12-19 · Independent written verification. |
+| 1 | [Sharp Cauchy bounds for tree truncations with finite side branches](01-sharp-cauchy-bounds-for-tree-truncations-with-finite-side-branches.md) | 2026-12-20 · Independent written verification. |
+| 1 | [Changing half-differences and partial tip observations on rooted trees](01-changing-half-differences-and-partial-tip-observations-on-trees.md) | 2026-12-20 · Independent written verification. |
 | 6 | [Exceptional rows and optimal common measures](06-discrete-pair-groupoid-exceptional-row-optimal-face.md) | 2026-12-18 · Independent written verification. |
+| 6 | [A positive gap in omitted capacities and an equality test for a fixed sequence](06-discrete-pair-positive-capacity-gap-equality.md) | 2026-12-20 · Independent written verification. |
+| 6 | [Retained row prices and the gap between two capacity cutoff bounds](06-discrete-pair-mass-ratio-and-retained-row-prices.md) | 2026-12-20 · Independent written verification. |
+| 6 | [When a third recurrent weight changes the optimal common measure](06-discrete-pair-third-capacity-threshold.md) | 2026-12-20 · Independent written verification. |
+| 6 | [A quadratic gain at the threshold for a finitely occurring weight](06-discrete-pair-finite-exception-threshold-asymptotics.md) | 2026-12-20 · Independent written verification. |
+| 6 | [Two exceptional rows can be necessary and always suffice for the optimal mass](06-discrete-pair-two-essential-exceptional-rows.md) | 2026-12-20 · Independent written verification. |
+| 6 | [Three exceptional rows can be necessary for three recurrent weights](06-discrete-pair-three-essential-exceptional-rows.md) | 2026-12-20 · Independent written verification. |
+| 6 | [Exactly k exceptional rows can be necessary for k recurrent weights](06-discrete-pair-sharp-exception-count.md) | 2026-12-20 · Independent written verification. |
 | 7 | [The two-block profile down to p = 103/98](07-right-gp-three-point-two-block-103-98-addendum.md) | 2026-12-18 · Independent written verification. |
 
 The stabilizer note proves a comparison for compact Hausdorff actions with uniformly bounded finite stabilizers, without requiring finitely many stabilizer elements or conjugacy classes. It separates the sharp matrix reconstruction constant from the bound for the inverse cohomological comparison.
