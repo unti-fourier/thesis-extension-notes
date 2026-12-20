@@ -135,6 +135,8 @@
 | 3 | [Budgeted endpoint recovery for linear programs with polynomial costs](03-budgeted-endpoint-recovery-for-linear-programs-with-polynomial-costs.md) | Lean-checked equivalence of sequential and continuous recovery for continuous right-hand sides and a possibly discontinuous budget. |
 | 3 | [Budget recovery with a prescribed modulus of continuity](03-budget-recovery-with-a-prescribed-modulus-of-continuity.md) | The modulus criterion and Lipschitz case are checked in Lean. The Hölder cutoff example was checked in writing. |
 | 3 | [Budget recovery from pointwise reduced-cost bounds](03-budget-recovery-from-pointwise-reduced-cost-bounds.md) | The pointwise reduced-cost recovery equivalence is checked in Lean. The fixed-set interpretation and examples are checked in writing. |
+| 3 | [Pointwise reduced-cost corrections without a continuous selection](03-pointwise-reduced-cost-corrections-without-a-continuous-selection.md) | 2026-12-19 · Independent written verification. |
+| 3 | [The sharp residual width for continuous corrections in the six-variable example](03-residual-width-threshold-for-continuous-corrections-addendum.md) | 2026-12-19 · Independent written verification. |
 | 5 | [An eight-cell Bernstein certificate for the sharp one-third overlap](05-free-group-boundary-one-third-eight-cell-bernstein.md) | Sharp continuous overlap $20/53$, giving limiting full $\ell^1$ defect $66/53$ at $m/R\to1/3$. Lean verifies both transports, the continuous maximin value and the stated group limit. |
 | 5 | [Optimal depth laws at the one-third ratio](05-free-group-boundary-one-third-optimal-depth-laws.md) | Written-checked classification of weak depth limits and uniform density bound; the numerical group limit is checked in Lean. |
 | 5 | [Saturated sets and the critical exponent for overlap certificates](05-overlap-certificates-saturated-sets-critical-l2.md) | Written-checked small-set criterion for bounded densities at $L^2$ and counterexamples below it. |
@@ -143,10 +145,14 @@
 | 5 | [Sharp trimming bounds for six and seven linearly ordered blocks](05-sharp-trimming-for-six-and-seven-linearly-ordered-blocks.md) | Sharp constants $23/2$ and $61/4$ for six and seven equal-mass atomless blocks, respectively. Independent written verification. |
 | 5 | [Sharp trimming for eight linearly ordered blocks](05-sharp-trimming-for-eight-linearly-ordered-blocks.md) | Sharp constant $39/2$ for eight equal-mass atomless blocks, allowing empty surviving pieces. Independent written verification. |
 | 5 | [Sharp trimming for five or more linearly ordered blocks](05-sharp-trimming-for-linearly-ordered-blocks.md) · [Lean source](SharpTrimming.lean) | 2026-12-17 · ✅ |
+| 5 | [Wasserstein stability of ordered cuts and strict adjacent inversions](05-wasserstein-stability-of-ordered-cuts-and-adjacent-inversions.md) | 2026-12-19 · Independent written verification. |
+| 5 | [Sharp trimming on the line with atoms](05-sharp-trimming-for-linearly-ordered-blocks-with-atoms.md) | 2026-12-19 · Independent written verification. |
 | 7 | [A transverse crossing for the three-point right $G_p$ constant under row weights](07-right-gp-three-point-transverse-crossing-under-row-weights.md) | With the stated weight-ratio hypothesis, the maximizing partition changes exactly once on $[1,4/3]$ and the constant has a corner. Written verification only. |
 | 1 | [Hölder realization of prescribed critical centres](01-holder-realization-of-prescribed-critical-centres.md) | 2026-12-18 · Independent written verification. |
 | 1 | [Coordinatewise clipping in the plane and the three-dimensional ball](01-coordinatewise-clipping-in-the-plane-and-the-three-dimensional-ball.md) | 2026-12-18 · Independent written verification. |
 | 1 | [Lipschitz realization of prescribed centres for fixed polytopes](01-lipschitz-realization-of-prescribed-centres-for-fixed-polytopes.md) | 2026-12-18 · Independent written verification. |
+| 1 | [Forced tips for a square target with Euclidean errors](01-forced-tips-for-a-square-target-with-euclidean-errors.md) | 2026-12-19 · Independent written verification. |
+| 1 | [Cylinder oscillation and uniform convergence on the ends of a rooted tree](01-cylinder-oscillation-and-uniform-cauchy-convergence-on-tree-ends.md) | 2026-12-19 · Independent written verification. |
 | 6 | [Exceptional rows and optimal common measures](06-discrete-pair-groupoid-exceptional-row-optimal-face.md) | 2026-12-18 · Independent written verification. |
 | 7 | [The two-block profile down to p = 103/98](07-right-gp-three-point-two-block-103-98-addendum.md) | 2026-12-18 · Independent written verification. |
 
