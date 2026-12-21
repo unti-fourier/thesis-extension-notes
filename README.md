@@ -141,6 +141,8 @@
 | 3 | [The cost of continuity in a six-variable correction problem](03-six-variable-weighted-euclidean-continuous-correction-gap.md) | 2026-12-20 · Independent written verification. |
 | 3 | [When do pointwise LP corrections admit a continuous choice?](03-continuous-lp-corrections-under-distance-budgets.md) | 2026-12-20 · Independent written verification. |
 | 3 | [Continuous LP corrections in polyhedral balls](03-continuous-lp-corrections-in-polyhedral-balls.md) | 2026-12-20 · Independent written verification. |
+| 3 | [From one-sided limits to piecewise affine LP corrections](03-one-sided-limits-and-piecewise-affine-lp-corrections.md) | 2026-12-21 · Independent written verification. |
+| 3 | [When rational LP data force irrational knot values](03-zero-join-rational-anchors.md) | 2026-12-21 · Independent written verification. |
 | 5 | [An eight-cell Bernstein certificate for the sharp one-third overlap](05-free-group-boundary-one-third-eight-cell-bernstein.md) | Sharp continuous overlap $20/53$, giving limiting full $\ell^1$ defect $66/53$ at $m/R\to1/3$. Lean verifies both transports, the continuous maximin value and the stated group limit. |
 | 5 | [Optimal depth laws at the one-third ratio](05-free-group-boundary-one-third-optimal-depth-laws.md) | Written-checked classification of weak depth limits and uniform density bound; the numerical group limit is checked in Lean. |
 | 5 | [Saturated sets and the critical exponent for overlap certificates](05-overlap-certificates-saturated-sets-critical-l2.md) | Written-checked small-set criterion for bounded densities at $L^2$ and counterexamples below it. |
