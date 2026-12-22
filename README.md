@@ -143,6 +143,16 @@
 | 3 | [Continuous LP corrections in polyhedral balls](03-continuous-lp-corrections-in-polyhedral-balls.md) | 2026-12-20 · Independent written verification. |
 | 3 | [From one-sided limits to piecewise affine LP corrections](03-one-sided-limits-and-piecewise-affine-lp-corrections.md) | 2026-12-21 · Independent written verification. |
 | 3 | [When rational LP data force irrational knot values](03-zero-join-rational-anchors.md) | 2026-12-21 · Independent written verification. |
+| 3 | [Irrational knot values for LP corrections with continuous rational data](03-irrational-knot-values-with-continuous-rational-data.md) | 2026-12-22 · Independent written verification. |
+| 3 | [Rational knot values in a six-cell family of continuous LP corrections](03-rational-knot-values-in-a-six-cell-family.md) | 2026-12-22 · Independent written verification. |
+| 3 | [Pointwise feasibility and shared knot values in a six-cell LP family](03-pointwise-feasibility-and-shared-knot-values.md) | 2026-12-22 · Independent written verification. |
+| 3 | [Moving an extra knot in a six-cell LP correction](03-moving-an-extra-knot-in-a-six-cell-lp.md) | 2026-12-22 · Independent written verification. |
+| 3 | [A sharp threshold for an extra knot in the leftmost cell of a six-cell LP correction](03-leftmost-extra-knot-threshold.md) | 2026-12-22 · Independent written verification. |
+| 3 | [Prescribing the value at one extra knot in a six-cell LP correction](03-prescribing-one-extra-knot-value.md) | 2026-12-22 · Independent written verification. |
+| 3 | [Prescribing only q₁₂ at two interior knots in the second six-cell LP family](03-prescribing-q12-at-two-interior-knots.md) | 2026-12-22 · Independent written verification. |
+| 3 | [Prescribing q₂₂ at the second extra knot can prevent a common extension in a six-cell LP](03-prescribing-q22-at-the-second-extra-knot.md) | 2026-12-22 · Independent written verification. |
+| 3 | [When the supremum is unattained as the right extra knot moves in a six-cell LP](03-unattained-supremum-as-the-right-knot-moves.md) | 2026-12-22 · Independent written verification. |
+| 3 | [Localizing budget violations near time 2 in a six-cell LP](03-localizing-budget-violations-near-time-two.md) | 2026-12-22 · Independent written verification. |
 | 5 | [An eight-cell Bernstein certificate for the sharp one-third overlap](05-free-group-boundary-one-third-eight-cell-bernstein.md) | Sharp continuous overlap $20/53$, giving limiting full $\ell^1$ defect $66/53$ at $m/R\to1/3$. Lean verifies both transports, the continuous maximin value and the stated group limit. |
 | 5 | [Optimal depth laws at the one-third ratio](05-free-group-boundary-one-third-optimal-depth-laws.md) | Written-checked classification of weak depth limits and uniform density bound; the numerical group limit is checked in Lean. |
 | 5 | [Saturated sets and the critical exponent for overlap certificates](05-overlap-certificates-saturated-sets-critical-l2.md) | Written-checked small-set criterion for bounded densities at $L^2$ and counterexamples below it. |
@@ -161,6 +171,12 @@
 | 1 | [Cylinder oscillation and uniform convergence on the ends of a rooted tree](01-cylinder-oscillation-and-uniform-cauchy-convergence-on-tree-ends.md) | 2026-12-19 · Independent written verification. |
 | 1 | [Sharp Cauchy bounds for tree truncations with finite side branches](01-sharp-cauchy-bounds-for-tree-truncations-with-finite-side-branches.md) | 2026-12-20 · Independent written verification. |
 | 1 | [Changing half-differences and partial tip observations on rooted trees](01-changing-half-differences-and-partial-tip-observations-on-trees.md) | 2026-12-20 · Independent written verification. |
+| 1 | [Free centres for a square target with Euclidean errors](01-free-centres-for-a-square-target-with-euclidean-errors.md) | 2026-12-22 · Independent written verification. |
+| 1 | [A sharp half-Hölder selection for all square-valued prescriptions on a convergent sequence](01-sharp-half-holder-selection-on-a-convergent-sequence.md) | 2026-12-22 · Independent written verification. |
+| 1 | [Sharp exponents for free centres and affine maps on a two-level Stacey base](01-sharp-exponents-on-a-two-level-stacey-base.md) | 2026-12-22 · Independent written verification. |
+| 1 | [Sharp exponents for free centres and affine maps on a three-level Stacey base](01-sharp-exponents-on-a-three-level-stacey-base.md) | 2026-12-22 · Independent written verification. |
+| 1 | [Sharp selection exponents on Stacey bases of finite height at least two](01-sharp-selection-exponents-at-finite-height.md) | 2026-12-22 · Independent written verification. |
+| 1 | [Uniform selection bounds for square-valued Stacey data at all finite heights](01-uniform-selection-bounds-at-all-finite-heights.md) | 2026-12-22 · Independent written verification. |
 | 6 | [Exceptional rows and optimal common measures](06-discrete-pair-groupoid-exceptional-row-optimal-face.md) | 2026-12-18 · Independent written verification. |
 | 6 | [A positive gap in omitted capacities and an equality test for a fixed sequence](06-discrete-pair-positive-capacity-gap-equality.md) | 2026-12-20 · Independent written verification. |
 | 6 | [Retained row prices and the gap between two capacity cutoff bounds](06-discrete-pair-mass-ratio-and-retained-row-prices.md) | 2026-12-20 · Independent written verification. |
