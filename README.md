@@ -176,6 +176,12 @@
 | 3 | [Three-row cancellation and second-refinement prices in kernel dimension four](03-three-row-cancellation-and-second-refinement-prices-in-kernel-dimension-four.md) | 2026-12-23 · Independent written verification. |
 | 3 | [Uniform small-subsystem repair and sharp refinement depth for continuous LP corrections](03-uniform-small-subsystem-repair-and-sharp-refinement-depth.md) | 2026-12-23 · Independent written verification. |
 | 3 | [Dual repair constants, visible normals and sharp Hölder moduli for continuous LP corrections](03-dual-repair-constants-visible-normals-and-sharp-holder-moduli.md) | 2026-12-23 · Independent written verification. |
+| 3 | [Sharp Hölder exponents for repairing proper subfamily intersections under a full-family distance identity](03-sharp-proper-subfamily-intersection-repair-exponents.md) | 2026-12-24 · Independent written verification. |
+| 3 | [Sharp constants for one source and reduction to $2q$ supporting half-spaces](03-sharp-one-source-constants-and-two-per-source-support-reduction.md) | 2026-12-24 · Independent written verification. |
+| 3 | [Unit set repair for finitely many sources and sharp exponents for supporting half-spaces](03-unit-set-repair-finite-source-sharp-exponents.md) | 2026-12-24 · Independent written verification. |
+| 3 | [Dimension, row count and source multiplicity in repair by supporting half-spaces](03-dimension-uniform-obstruction-and-source-multiplicity-repair.md) | 2026-12-24 · Independent written verification. |
+| 3 | [The second asymptotic term and the structure of near equality in proper-subfamily intersection repair](03-proper-subfamily-second-asymptotic-term-and-near-equality-structure.md) | 2026-12-24 · Companion paper 1 of 2. Independent written verification and final comparison complete. |
+| 3 | [Growth of arbitrary repair certificates and second-order rigidity of the specified origin](03-arbitrary-certificates-growth-and-second-order-origin-rigidity.md) | 2026-12-24 · Companion paper 2 of 2. Independent written verification and final comparison complete. |
 | 5 | [An eight-cell Bernstein certificate for the sharp one-third overlap](05-free-group-boundary-one-third-eight-cell-bernstein.md) | Sharp continuous overlap $20/53$, giving limiting full $\ell^1$ defect $66/53$ at $m/R\to1/3$. Lean verifies both transports, the continuous maximin value and the stated group limit. |
 | 5 | [Optimal depth laws at the one-third ratio](05-free-group-boundary-one-third-optimal-depth-laws.md) | Written-checked classification of weak depth limits and uniform density bound; the numerical group limit is checked in Lean. |
 | 5 | [Saturated sets and the critical exponent for overlap certificates](05-overlap-certificates-saturated-sets-critical-l2.md) | Written-checked small-set criterion for bounded densities at $L^2$ and counterexamples below it. |
@@ -186,6 +192,10 @@
 | 5 | [Sharp trimming for five or more linearly ordered blocks](05-sharp-trimming-for-linearly-ordered-blocks.md) · [Lean source](SharpTrimming.lean) | 2026-12-17 · ✅ |
 | 5 | [Wasserstein stability of ordered cuts and strict adjacent inversions](05-wasserstein-stability-of-ordered-cuts-and-adjacent-inversions.md) | 2026-12-19 · Independent written verification. |
 | 5 | [Sharp trimming on the line with atoms](05-sharp-trimming-for-linearly-ordered-blocks-with-atoms.md) | 2026-12-19 · Independent written verification. |
+| 5 | [Sharp ordered trimming with five extra atoms and the classification of odd extremal words](05-sharp-five-extra-atoms-and-odd-extremal-word-classification.md) | 2026-12-24 · Independent written verification. |
+| 5 | [The sharp ordered trimming inequality with three extra atoms and the classification of extremal words](05-sharp-three-extra-atoms-and-extremal-word-classification.md) | 2026-12-24 · Independent written verification. |
+| 5 | [Sharp constants for ordered trimming with a finite budget of labelled atoms](05-sharp-finite-atomic-budget-ordering-constants.md) | 2026-12-24 · Independent written verification. |
+| 5 | [Sharp ordered trimming at every finite atom budget and a six-variable reduction for prescribed label sizes](05-general-finite-atomic-budget-and-fixed-label-six-variable-reduction.md) | 2026-12-24 · Independent written verification. |
 | 7 | [A transverse crossing for the three-point right $G_p$ constant under row weights](07-right-gp-three-point-transverse-crossing-under-row-weights.md) | With the stated weight-ratio hypothesis, the maximizing partition changes exactly once on $[1,4/3]$ and the constant has a corner. Written verification only. |
 | 1 | [Hölder realization of prescribed critical centres](01-holder-realization-of-prescribed-critical-centres.md) | 2026-12-18 · Independent written verification. |
 | 1 | [Coordinatewise clipping in the plane and the three-dimensional ball](01-coordinatewise-clipping-in-the-plane-and-the-three-dimensional-ball.md) | 2026-12-18 · Independent written verification. |
@@ -200,6 +210,10 @@
 | 1 | [Sharp exponents for free centres and affine maps on a three-level Stacey base](01-sharp-exponents-on-a-three-level-stacey-base.md) | 2026-12-22 · Independent written verification. |
 | 1 | [Sharp selection exponents on Stacey bases of finite height at least two](01-sharp-selection-exponents-at-finite-height.md) | 2026-12-22 · Independent written verification. |
 | 1 | [Uniform selection bounds for square-valued Stacey data at all finite heights](01-uniform-selection-bounds-at-all-finite-heights.md) | 2026-12-22 · Independent written verification. |
+| 1 | [Gap compression preserves the groups of a scale tree](01-obtainable-tree-coding-gap-compression-and-static-count.md) | 2026-12-24 · Independent written verification. |
+| 1 | [Why the code for obtainable trees needs group selection information](01-necessity-of-group-selection-masks-in-obtainable-tree-coding.md) | 2026-12-24 · Independent written verification. |
+| 1 | [Failure prefixes and sharp stage budgets for recursive scale-tree decoding](01-obtainable-tree-coding-failure-prefix-stage-budgets.md) | 2026-12-24 · Independent written verification for the specified abstract protocol. |
+| 1 | [Online prefix feasibility and streaming bounds for the ordered scale-tree code](01-obtainable-tree-coding-online-prefix-feasibility-and-streaming-bounds.md) | 2026-12-24 · Independent written verification of the online test and streaming bounds. |
 | 6 | [Exceptional rows and optimal common measures](06-discrete-pair-groupoid-exceptional-row-optimal-face.md) | 2026-12-18 · Independent written verification. |
 | 6 | [A positive gap in omitted capacities and an equality test for a fixed sequence](06-discrete-pair-positive-capacity-gap-equality.md) | 2026-12-20 · Independent written verification. |
 | 6 | [Retained row prices and the gap between two capacity cutoff bounds](06-discrete-pair-mass-ratio-and-retained-row-prices.md) | 2026-12-20 · Independent written verification. |
@@ -209,5 +223,14 @@
 | 6 | [Three exceptional rows can be necessary for three recurrent weights](06-discrete-pair-three-essential-exceptional-rows.md) | 2026-12-20 · Independent written verification. |
 | 6 | [Exactly k exceptional rows can be necessary for k recurrent weights](06-discrete-pair-sharp-exception-count.md) | 2026-12-20 · Independent written verification. |
 | 7 | [The two-block profile down to p = 103/98](07-right-gp-three-point-two-block-103-98-addendum.md) | 2026-12-18 · Independent written verification. |
+| 7 | [Certified bounds for two pairs and a singleton in the five-point right $G_{3/2}$ problem](07-right-gp-five-point-two-pairs-certified-bounds.md) | 2026-12-24 · Independent written verification of regional bounds. The full two-pair problem remains open. |
+| 7 | [Five equally weighted points for the right $G_{3/2}$ constant](07-right-gp-five-point-equal-weight-singletons-and-mixed-partitions.md) | 2026-12-24 · Independent written verification of the singleton value and two mixed-partition comparisons. |
+| 7 | [Adding points of weight zero to the right $G_{3/2}$ problem and the five-point asymptotics](07-right-gp-zero-weight-extension-and-five-point-asymptotics.md) | 2026-12-24 · Independent written verification. |
+| 7 | [All fifteen partitions for the four-point right $G_{3/2}$ constant](07-right-gp-four-point-all-partitions.md) | 2026-12-24 · Independent written verification. |
+| 7 | [The exact critical row weight for the three-point right $G_p$ constant at $p=3/2$](07-right-gp-exact-three-point-critical-weight-threshold.md) | 2026-12-24 · Independent written verification. |
+
+**Status of the 19 notes added on 24 December 2026.** These working papers passed independent written mathematical checks. They have not been peer reviewed or verified in Lean. External primary sources and priority remain unchecked. Each note specifies the scope of its results and the questions left open.
+
+**Verification status of the two companion papers.** The statements concerning pending final comparisons in these working papers describe their status when the respective files were prepared. Both corrected editions subsequently passed the final independent comparison against their reviewed English texts. The distributed files preserve those editions unchanged. The independent checks comprise written mathematical audits and final comparisons of the corrected texts. Neither paper has been peer reviewed or formally verified in Lean. External primary-source verification and priority assessment remain open. The limitations of the supplementary numerical checks and the unresolved mathematical questions stated in each paper remain in effect.
 
 The stabilizer note proves a comparison for compact Hausdorff actions with uniformly bounded finite stabilizers, without requiring finitely many stabilizer elements or conjugacy classes. It separates the sharp matrix reconstruction constant from the bound for the inverse cohomological comparison.
