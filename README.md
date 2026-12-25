@@ -236,6 +236,7 @@
 | 1 | [Greatest feasible starts for unit descending chains](extension-01-unit-descending-chain-greedy-core-independent-lean-verification-english-audited-2026-12-25.md) | 2026-12-25 · Work in progress. Independent Lean verification within the scope stated in the note. |
 | 5 | [Central optimization and exact ordered trimming under a total atom budget](05-central-optimization-closed-form-large-atomic-budgets-english-public-2026-12-25.md) | 2026-12-25 · Work in progress. Independent written review and final edition comparison. Public edition. |
 | 5 | [Sharp ordered trimming for five labels with eight through twelve excess atoms](05-five-label-finite-atomic-budgets-eight-through-twelve-english-audited-2026-12-25.md) | 2026-12-25 · Work in progress. Independent written mathematical review and final comparison of this edition. |
+| 5 | [Sharp ordered trimming for six labels with 6 to 191 extra atoms](05-six-label-finite-atomic-budgets-six-through-one-hundred-ninety-one-english-audited-2026-12-25.md) | 2026-12-25 · Work in progress. Independent written mathematical review and final comparison of this edition. |
 
 **Status of the 19 notes added on 24 December 2026.** These working papers passed independent written mathematical checks. They have not been peer reviewed or verified in Lean. External primary sources and priority remain unchecked. Each note specifies the scope of its results and the questions left open.
 
